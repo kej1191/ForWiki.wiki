@@ -1,1 +1,1 @@
-CounterStrike : Global Offensive 게인 위키
+CounterStrike : Global Offensive 개인 위키
