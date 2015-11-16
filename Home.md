@@ -1,3 +1,4 @@
+#Counter Strike Global Offensive#
 ##개요##
 
 > **12년 전 전설의 FPS가 돌아오다**
