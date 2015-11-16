@@ -1,5 +1,5 @@
 ==개요==
-{{유튜브|edYCtaNueQY}}
+<youtube>dYCtaNueQY</youtube>
 
 <del> 해체 중지하면 초기화다.</del>
 {{인용문| '''12년 전 전설의 FPS가 돌아오다'''}}
